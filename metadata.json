@@ -1,0 +1,6 @@
+{
+  "name": "Recetario de Cocina Visual",
+  "description": "Recetario de cocina interactivo, accesible y visual diseñado para niños y niñas con discapacidades cognitivas de la Escuela Especial N°2031. Fomenta la autonomía y el aprendizaje lúdico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
